@@ -1,0 +1,16 @@
+# ARA Games (aramakes.github.io)
+
+> Root discovery index for ARA Games — free, ad-free browser games for kids made from Ara's notebook ideas.
+
+## Main Hub & Feeds
+- Hub: https://aramakes.github.io/ara-games/
+- Hub llms.txt: https://aramakes.github.io/ara-games/llms.txt
+- Hub llms-full.txt: https://aramakes.github.io/ara-games/llms-full.txt
+- RSS Feed: https://aramakes.github.io/ara-games/feed.xml
+
+## Live Games
+- [Particle Sandbox](https://aramakes.github.io/particle-sandbox/): Paint sand, water, fire, and walls to play.
+
+## Official Channels
+- YouTube: https://www.youtube.com/@ARA_Makes
+- GitHub: https://github.com/aramakes
